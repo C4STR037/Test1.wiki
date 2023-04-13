@@ -1,0 +1,1 @@
+[[/images/path/to/image.ext|(https://files.fm/u/x7te97t8w)]]
